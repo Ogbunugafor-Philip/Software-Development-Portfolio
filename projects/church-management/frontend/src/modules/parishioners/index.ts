@@ -1,0 +1,1 @@
+export { ParishionersScreen } from "./ParishionersScreen";

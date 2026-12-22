@@ -1,0 +1,15 @@
+**/.env
+**/.env.*
+!**/.env.example
+*.tfstate*
+*.tfvars
+*.pem
+*.key
+*.pkl
+*.xlsx
+*.csv
+*.sqlite*
+*.db
+__pycache__/
+node_modules/
+.terraform/
